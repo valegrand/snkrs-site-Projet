@@ -1,0 +1,636 @@
+/* assets/css/style.css */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: rgba(255,255,255,0.95);
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    overflow-x: auto;
+    main {
+    flex: 1;
+    }
+}
+
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+
+.catalogue {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px 60px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+
+.produit {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.produit img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+
+.ajouter-panier {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ajouter-panier:hover {
+    background-color: #333;
+}
+
+button[name="maj_quantites"] {
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[name="maj_quantites"]:hover {
+    background-color: #218838;
+}
+
+button[type="submit"] {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    background-color: #6772e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #5469d4;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: url('/snkrs-site/assets/img/bg.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+main {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+
+.accueil-container {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+.accueil-container h2 {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.accueil-container p {
+    font-size: 1.5em;
+    max-width: 600px;
+}
+
+
+.produits-header {
+    text-align: center;
+    padding: 60px 20px 30px;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+.produits-header h2 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+.produits-header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.produit {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.form-container {
+    max-width: 400px;
+    margin: 80px auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.form-container form input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.form-container form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.form-container form button:hover {
+    background-color: #222;
+}
+
+.form-erreur {
+    color: red;
+    margin-top: 10px;
+}
+
+
+.panier-container {
+    max-width: 700px;
+    margin: 60px auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.panier-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+.panier-liste {
+    list-style-type: none;
+    padding: 0;
+}
+
+.panier-liste li {
+    background: #f8f8f8;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.supprimer-lien {
+    color: red;
+    font-weight: bold;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.panier-total {
+    font-size: 1.3em;
+    margin-top: 20px;
+    text-align: right;
+}
+
+button[name="maj_quantites"] {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 20px;
+    background-color: #000;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button[name="maj_quantites"]:hover {
+    background-color: #222;
+}
+
+.btn-valider {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-valider:hover {
+    background-color: #218838;
+}
+
+
+.valider-container {
+    max-width: 700px;
+    margin: 60px auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.valider-container h2 {
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+.btn-stripe {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #6772e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn-stripe:hover {
+    background-color: #5469d4;
+}
+
+.connexion-necessaire {
+    max-width: 500px;
+    margin: 100px auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.connexion-necessaire h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.connexion-necessaire p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.btn-connexion {
+    padding: 10px 20px;
+    background-color: #000;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-connexion:hover {
+    background-color: #222;
+}
+
+.compte-container {
+    max-width: 500px;
+    margin: 60px auto;
+    background-color: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.compte-container h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.compte-container p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.compte-actions {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-mon-compte {
+    padding: 12px;
+    background-color: #000;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-mon-compte:hover {
+    background-color: #333;
+}
+
+.commandes-container {
+    max-width: 800px;
+    margin: 60px auto;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.commandes-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.commande {
+    background: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.commande h3 {
+    margin: 0 0 10px;
+}
+
+.commande ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.filtres {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.filtre-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.filtre-form label {
+    font-weight: bold;
+}
+
+.filtre-form select,
+.filtre-form input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.filtre-form button {
+    padding: 10px 15px;
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filtre-form button:hover {
+    background-color: #222;
+}
+
+.fiche-produit {
+    max-width: 1000px;
+    margin: 60px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+.fiche-produit img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.fiche-details {
+    flex: 1;
+    min-width: 300px;
+}
+
+.fiche-details h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.fiche-details select, .fiche-details button {
+    margin-top: 10px;
+}
+
+.avis {
+    margin-top: 30px;
+}
+
+.avis ul {
+    list-style: none;
+    padding: 0;
+}
+
+.avis li {
+    margin-bottom: 8px;
+}
+
+
+.btn-retour {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #000;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-retour:hover {
+    background-color: #222;
+}
+
+.banniere-rgpd {
+    background-color: #f1f1f1;
+    color: #333;
+    font-size: 0.85em;
+    text-align: center;
+    padding: 10px 20px;
+    border-top: 1px solid #ccc;
+}
+
+
+.modal-rgpd {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 600px;
+    position: relative;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+.modal-rgpd {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 600px;
+    position: relative;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
